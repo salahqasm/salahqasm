@@ -10,7 +10,6 @@ _Building scalable web applications with Node.js, TypeScript & React_
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/salahqasm)
 [![Email](https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white)](mailto:salahqasm@outlook.com)
-[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/salahqasm)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=salahqasm&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS)
 
@@ -19,16 +18,6 @@ _Building scalable web applications with Node.js, TypeScript & React_
 ---
 
 ## 🚀 About Me
-
-```typescript
-const salah = {
-  role: 'Full Stack Software Engineer',
-  focus: ['Node.js', 'TypeScript', 'React', 'Cloud Architecture'],
-  currentlyLearning: ['System Design', 'Distributed Systems'],
-  funFact: "I debug with console.log and I'm proud of it 😄",
-  contact: 'salahqasm@outlook.com',
-}
-```
 
 - 🔭 Building scalable **REST APIs** and **cloud-native** web applications
 - 🤝 Open to collaborating on interesting open-source projects
