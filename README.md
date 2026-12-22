@@ -6,8 +6,6 @@
 
 **Full Stack Software Engineer**
 
-_Building scalable web applications with Node.js, TypeScript & React_
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/salahqasm)
 [![Email](https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white)](mailto:salahqasm@outlook.com)
 
